@@ -25,8 +25,8 @@
 [cs1]: https://github.com/WebisD/Source-Code-Inspection/wiki/Especificacao-dos-Casos-de-Uso#131-csu01--inserir-dinheiro
 [cs2]: https://github.com/WebisD/Source-Code-Inspection/wiki/Especificacao-dos-Casos-de-Uso#132-csu02--solicitar-bilhete
 [cs3]: https://github.com/WebisD/Source-Code-Inspection/wiki/Especificacao-dos-Casos-de-Uso#132-csu03--solicitar-troco
-[prototipo]: https://github.com/WebisD/Source-Code-Inspection/wiki
-[mainTela]: https://github.com/WebisD/Source-Code-Inspection/wiki
+[prototipo]: https://github.com/WebisD/Source-Code-Inspection/wiki/Prototipos#14-prot%C3%B3tipos
+[mainTela]: https://github.com/WebisD/Source-Code-Inspection/wiki/Prototipos#141-tela-principal
 
 
 ### 2. Projeto Orientado a Objetos
@@ -37,8 +37,8 @@
 * [2.4 Diagrama de Seqüência – Solicitar bilhete][sequenciaSolBilhete]
 * [2.5 Diagrama de Seqüência – Solicitar troco][sequenciaSolTroco]
 
-[classesPrincipal]: https://github.com/WebisD/Source-Code-Inspection/wiki
-[classesInteracao]: https://github.com/WebisD/Source-Code-Inspection/wiki
-[sequenciaInserir]: https://github.com/WebisD/Source-Code-Inspection/wiki
-[sequenciaSolBilhete]: https://github.com/WebisD/Source-Code-Inspection/wiki
-[sequenciaSolTroco]: https://github.com/WebisD/Source-Code-Inspection/wiki
+[classesPrincipal]: https://github.com/WebisD/Source-Code-Inspection/wiki/Projeto-Orientado-a-Objetos#21-diagrama-de-classes-principal
+[classesInteracao]: https://github.com/WebisD/Source-Code-Inspection/wiki/Projeto-Orientado-a-Objetos#22-diagrama-de-classes-de-intera%C3%A7%C3%A3o
+[sequenciaInserir]: https://github.com/WebisD/Source-Code-Inspection/wiki/Projeto-Orientado-a-Objetos#23-diagrama-de-seq%C3%BC%C3%AAncia--inserir-dinheiro
+[sequenciaSolBilhete]: https://github.com/WebisD/Source-Code-Inspection/wiki/Projeto-Orientado-a-Objetos#24-diagrama-de-seq%C3%BC%C3%AAncia--solicitar-bilhete
+[sequenciaSolTroco]: https://github.com/WebisD/Source-Code-Inspection/wiki/Projeto-Orientado-a-Objetos#25-diagrama-de-seq%C3%BC%C3%AAncia--solicitar-troco

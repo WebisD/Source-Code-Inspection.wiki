@@ -2,4 +2,4 @@
 
 ## 1.4.1 Tela principal
 
-![](images/mainScreen.png)
+![](images/MainScreen.png)
