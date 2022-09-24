@@ -14,7 +14,7 @@
 * [1.3 Especificação dos Casos de Uso][especificacao]
     * [1.3.1 CSU01 – Inserir dinheiro][cs1]
     * [1.3.2 CSU02 – Solicitar bilhete][cs2]
-    * [1.3.2 CSU03 – Solicitar troco][cs3]
+    * [1.3.3 CSU03 – Solicitar troco][cs3]
 * [1.4 Protótipos][prototipo]
     * [1.4.1 Tela principal][mainTela]
 
